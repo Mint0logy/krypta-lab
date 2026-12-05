@@ -1,0 +1,25 @@
+# Local data and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.pcap
+*.pcapng
+*.cap
+*.log
+*.db
+*.sqlite
+*.img
+*.bin
+
+# Build and editor files
+node_modules/
+dist/
+coverage/
+__pycache__/
+.vscode/
+.DS_Store
+Thumbs.db
